@@ -1,17 +1,45 @@
-<p align="center"><a href="https://www.youtube.com/watch?v=9a8GVY7MR1c"><img src="https://img.youtube.com/vi/9a8GVY7MR1c/maxresdefault.jpg" alt="Grand Apex official trailer" width="100%"></a></p>
+<p align="center"><a href="https://grandapex.vercel.app"><img src=".github/banner.jpg" alt="Grand Apex: A Formula-style racing game with 24 circuits, a driver career, live commentary and a race engineer." width="100%"></a></p>
 
-<h1 align="center">Grand Apex</h1>
-<p align="center">A Formula-style racing game with 24 circuits, a driver career, live commentary and a race engineer.<br>Free for Windows and macOS. By <a href="https://boseitgames.vercel.app">Boseit Games</a>.</p>
-<p align="center"><a href="https://grandapex.vercel.app"><b>Website</b></a> · <a href="https://grandapex.vercel.app/download"><b>Download</b></a> · <a href="https://www.youtube.com/watch?v=9a8GVY7MR1c"><b>Trailer</b></a> · <a href="https://boseit.itch.io/grand-apex"><b>itch.io</b></a></p>
+<p align="center"><b>A free desktop game for Windows and macOS by <a href="https://boseitgames.vercel.app">Boseit Games</a>.</b> It is not a browser game.</p>
+<p align="center"><a href="https://grandapex.vercel.app"><b>Website</b></a> · <a href="https://grandapex.vercel.app/download"><b>Download</b></a> · <a href="https://boseit.itch.io/grand-apex"><b>itch.io</b></a> · <a href="https://www.youtube.com/watch?v=9a8GVY7MR1c"><b>Trailer</b></a> · <a href="https://github.com/boseit-dev/boseit-builds/releases?q=grand-apex"><b>All releases</b></a></p>
 
-## Download version 1.8.8
+> [!NOTE]
+> This is the public showcase for Grand Apex. The game is free to play but it is not open source: the source code is private, and this repository holds no game code. Downloads come from [boseit-builds](https://github.com/boseit-dev/boseit-builds).
 
-| Build | Link | Size |
+## Download
+
+Latest version: **<!-- sync:version:grand-apex -->1.8.8<!-- /sync -->**, released <!-- sync:date:grand-apex -->15 December 2026<!-- /sync -->.
+
+<!-- sync:downloads:grand-apex -->
+| Build | Download | Size |
 |---|---|---|
-| Windows (64-bit, zip) | [Download](https://github.com/boseit-dev/boseit-builds/releases/download/grand-apex-1.8.8/GrandApex-1.8.8-windows-x64.zip) | 247 MB |
-| macOS (Apple silicon and Intel) | [Download](https://github.com/boseit-dev/boseit-builds/releases/download/grand-apex-1.8.8/GrandApex-1.8.8-macos-universal.zip) | 318 MB |
+| Windows (64-bit, zip) | [GrandApex-1.8.8-windows-x64.zip](https://github.com/boseit-dev/boseit-builds/releases/download/grand-apex-1.8.8/GrandApex-1.8.8-windows-x64.zip) | 247 MB |
+| macOS (Apple silicon and Intel) | [GrandApex-1.8.8-macos-universal.zip](https://github.com/boseit-dev/boseit-builds/releases/download/grand-apex-1.8.8/GrandApex-1.8.8-macos-universal.zip) | 318 MB |
+<!-- /sync -->
 
-All builds and release notes: [boseit-builds releases](https://github.com/boseit-dev/boseit-builds/releases?q=grand-apex). Installed copies update themselves.
+Installed copies update themselves. Installing steps are [below](#installing).
+
+<details><summary>SHA-256 checksums</summary>
+
+<!-- sync:checksums:grand-apex -->
+| File | SHA-256 |
+|---|---|
+| `GrandApex-1.8.8-windows-x64.zip` | `75e5041516e676f5fa408628a3eb99057e43e17a95161de87c2a7aae6dfba649` |
+| `GrandApex-1.8.8-macos-universal.zip` | `426a08b4f903cc09327dd2593da5eba8f6c0e0ee80775917fa53e19636e6c57b` |
+<!-- /sync -->
+
+To check a download on a Mac, run `shasum -a 256` followed by the file name in Terminal. On Windows, run `certutil -hashfile` followed by the file name and `SHA256` in Command Prompt. The result should match the table.
+</details>
+
+## Trailer
+
+<a href="https://www.youtube.com/watch?v=9a8GVY7MR1c"><img src="https://img.youtube.com/vi/9a8GVY7MR1c/maxresdefault.jpg" alt="Grand Apex official trailer on YouTube" width="100%"></a>
+
+## Screenshots
+
+<img src="screenshots/01-start-grid-danube-grand-prix.jpg" alt="Grand Apex: start grid danube grand prix" width="49%"> <img src="screenshots/02-wheel-to-wheel-battle-dusk.jpg" alt="Grand Apex: wheel to wheel battle dusk" width="49%"> <img src="screenshots/03-race-hud-cockpit-paulista-grand-prix.jpg" alt="Grand Apex: race hud cockpit paulista grand prix" width="49%"> <img src="screenshots/04-night-race-neon-strip-grand-prix.jpg" alt="Grand Apex: night race neon strip grand prix" width="49%"> <img src="screenshots/05-pit-stop-crew-at-work.jpg" alt="Grand Apex: pit stop crew at work" width="49%">
+
+<img src="screenshots/grand-apex-gameplay-1.gif" alt="Grand Apex gameplay clip 1" width="49%"> <img src="screenshots/grand-apex-gameplay-2.gif" alt="Grand Apex gameplay clip 2" width="49%">
 
 **Grand Apex** is a free downloadable desktop game for Windows and macOS by Boseit Games. It is not a browser game, and it has no in-game purchases.
 
@@ -28,9 +56,14 @@ Race a full season of a Formula-style championship on 24 circuits against 22 dri
 - TV broadcast cameras, telemetry and photo mode
 - Keyboard, gamepad and steering wheel support
 
-## Latest version
+## Multiplayer
 
-Version 1.8.8, released 15 December 2026. See the [changelog](https://grandapex.vercel.app/updates) for what changed.
+Grand Apex has three ways to race with others:
+- **Split-screen:** two players on one computer.
+- **Online races:** up to 22 drivers. You need a free Boseit account for online races. A race room exists only while its lobby is open, and there is no chat between players.
+- **Local network:** race over your own network.
+
+Single-player races work fully offline with no account.
 
 ## Platforms and system requirements
 - **Windows:** Windows 10 or 11, 64-bit. Minimum: dual-core 2.5 GHz, 8 GB RAM, WebGL 2 graphics (Intel UHD 620 or better). Recommended: quad-core 3 GHz, 16 GB RAM, GTX 1060 / RX 580 or better.
@@ -51,6 +84,12 @@ Version 1.8.8, released 15 December 2026. See the [changelog](https://grandapex.
 
 These are the defaults, and every keyboard action can be rebound in Settings. Gamepads work out of the box: the left stick steers, RT and LT are throttle and brake, and View / Back opens the pit strategy menu. Steering wheels and pedals are supported, with a calibration screen in Settings.
 
+## Accessibility
+- Every keyboard action can be rebound in Settings → Controls.
+- Gamepads work out of the box. Steering wheels and pedals are supported, with a calibration screen.
+- Race setup lets you choose AI skill, damage and assists.
+- Graphics presets start at Low, so older computers can turn down shadows, reflections and crowds.
+
 ## Installing
 
 Grand Apex isn't code-signed or notarised, so Windows SmartScreen and macOS each show a warning the first time you open it. That means the file has no publisher certificate, not that a problem was found. You only need to approve it once.
@@ -65,18 +104,79 @@ Grand Apex isn't code-signed or notarised, so Windows SmartScreen and macOS each
 - Run GrandApex.exe.
 - If SmartScreen says "Windows protected your PC", click More info, then Run anyway.
 
+## FAQ
+
+### Is Grand Apex free?
+
+Yes. There are no in-game purchases.
+
+### Is it a browser game?
+
+No. It is a downloadable desktop game. There is no browser version.
+
+### Do I need an account?
+
+No. Everything works offline without one. A free Boseit account adds cloud saves and online races, and the same account works in every Boseit game.
+
+### Why does my Mac or PC warn me when I open it?
+
+The game is not code-signed on Windows, and on Mac it is ad-hoc signed only, not notarised by Apple. The warning means the file has no publisher certificate, not that a problem was found. On Mac, right-click the app, choose Open, then Open again. If it is still blocked, use System Settings → Privacy & Security → Open Anyway. On Windows, click More info, then Run anyway.
+
+### Does it update itself?
+
+Yes. It checks for a new version when it starts and downloads it in the background. Nothing restarts on its own, so you choose when to update.
+
+### Are the teams and drivers real?
+
+No. Every team, driver, sponsor and event is fictional. The circuits are based on real places, built from OpenStreetMap and NASA elevation data.
+
+### Where are my saves?
+
+On your computer. If you sign in, a cloud copy is kept too, but the copy on your computer is the real one and the cloud copy never overwrites it without asking.
+
 ## Free Boseit account
 
 You can play offline without an account. A free Boseit account adds cloud saves and online races, and the same account works in every Boseit game.
 
-## Screenshots
+## Support and bug reports
 
-<img src="screenshots/01-start-grid-danube-grand-prix.jpg" alt="Grand Apex screenshot" width="49%"> <img src="screenshots/02-wheel-to-wheel-battle-dusk.jpg" alt="Grand Apex screenshot" width="49%"> <img src="screenshots/03-race-hud-cockpit-paulista-grand-prix.jpg" alt="Grand Apex screenshot" width="49%"> <img src="screenshots/04-night-race-neon-strip-grand-prix.jpg" alt="Grand Apex screenshot" width="49%"> <img src="screenshots/05-pit-stop-crew-at-work.jpg" alt="Grand Apex screenshot" width="49%">
+Send a bug report from the main menu, Settings or the crash screen in the game. You can also use the [Grand Apex support page](https://grandapex.vercel.app/support) or the [Boseit Games support page](https://boseitgames.vercel.app/support). To delete your Boseit account, see [account deletion](https://grandapex.vercel.app/account-deletion).
 
-## Support
+## Credits and licences
 
-Report a problem or ask a question on the [Boseit Games support page](https://boseitgames.vercel.app/support).
+Grand Apex is an original game made by Boseit Games (Aarush). It uses work from others, listed on the [credits page](https://grandapex.vercel.app/credits):
+- Circuit geometry © OpenStreetMap contributors (ODbL). Elevation from NASA SRTM (public domain).
+- Car model based on “2025 F1 CAR” by Abu Saif (CC BY 4.0). Cockpit steering wheel by OscarContrerasLithgow (CC BY 4.0). Gloves and arms by JUST (CC BY 4.0).
+- Pit crew, marshals, podium people and fans: Microsoft Rocketbox Avatar Library (MIT). Textures and skies from Poly Haven (CC0), façades from ambientCG (CC0).
+- Commentary voice made with Kyutai Pocket TTS (CC BY 4.0). Race engineer voice made with Kokoro-82M by hexgrad (Apache-2.0).
+- Engine sound based on “Race Car” by u_xg7ssi08yr (Pixabay Content License).
+- three.js (MIT), including its DRACO decoder (Apache-2.0). supabase-js (MIT). Saira and Saira Condensed by Omnibus-Type (SIL Open Font License 1.1).
+
+## Privacy
+
+There are no ads and no tracking, and nothing is sold. Without an account your progress stays on your device. With a Boseit account, the game stores your email, username, display name, optional picture and cloud saves. Bug reports include what you write and basic system details. Talking to the race engineer by voice is optional and off until you allow the microphone: a short recording of each thing you say is sent to the Grand Apex server and turned into text by Groq's speech recognition, and the text plus a race snapshot is used to write the reply. Recordings, text and replies are not stored. Read the [Grand Apex privacy policy](https://grandapex.vercel.app/privacy) and [terms](https://grandapex.vercel.app/terms).
+
+## Version history
+
+<!-- sync:history:grand-apex -->
+| Version | Released | Release notes |
+|---|---|---|
+| 1.8.8 | 15 December 2026 | [What's new in 1.8.8](https://github.com/boseit-dev/boseit-builds/releases/tag/grand-apex-1.8.8) |
+| 1.8.7 | 14 December 2026 | [What's new in 1.8.7](https://github.com/boseit-dev/boseit-builds/releases/tag/grand-apex-1.8.7) |
+| 1.8.6 | 12 December 2026 | [What's new in 1.8.6](https://github.com/boseit-dev/boseit-builds/releases/tag/grand-apex-1.8.6) |
+| 1.8.5 | 9 December 2026 | [What's new in 1.8.5](https://github.com/boseit-dev/boseit-builds/releases/tag/grand-apex-1.8.5) |
+| 1.8.4 | 7 December 2026 | [What's new in 1.8.4](https://github.com/boseit-dev/boseit-builds/releases/tag/grand-apex-1.8.4) |
+| 1.8.3 | 6 December 2026 | [What's new in 1.8.3](https://github.com/boseit-dev/boseit-builds/releases/tag/grand-apex-1.8.3) |
+| 1.8.2 | 6 December 2026 | [What's new in 1.8.2](https://github.com/boseit-dev/boseit-builds/releases/tag/grand-apex-1.8.2) |
+| 1.8.1 | 5 December 2026 | [What's new in 1.8.1](https://github.com/boseit-dev/boseit-builds/releases/tag/grand-apex-1.8.1) |
+<!-- /sync -->
+
+Every release, with full notes and checksums, is on the [releases page](https://github.com/boseit-dev/boseit-builds/releases?q=grand-apex).
+
+## Security
+
+Please report security problems privately, as described in the [security policy](https://github.com/boseit-dev/grand-apex-game/security/policy). Don't post them in a public issue.
 
 ---
 
-This repository is the public showcase for Grand Apex. The game's source code is private. Screenshots are from the real game.
+Grand Apex © Boseit Games. All rights reserved. Screenshots and clips are from the real game.
