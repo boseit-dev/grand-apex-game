@@ -37,7 +37,7 @@ To check a download on a Mac, run `shasum -a 256` followed by the file name in T
 
 ## Screenshots
 
-<img src="screenshots/01-start-grid-danube-grand-prix.jpg" alt="Grand Apex: start grid danube grand prix" width="49%"> <img src="screenshots/02-wheel-to-wheel-battle-dusk.jpg" alt="Grand Apex: wheel to wheel battle dusk" width="49%"> <img src="screenshots/03-race-hud-cockpit-paulista-grand-prix.jpg" alt="Grand Apex: race hud cockpit paulista grand prix" width="49%"> <img src="screenshots/04-night-race-neon-strip-grand-prix.jpg" alt="Grand Apex: night race neon strip grand prix" width="49%"> <img src="screenshots/05-pit-stop-crew-at-work.jpg" alt="Grand Apex: pit stop crew at work" width="49%">
+<img src="screenshots/01-start-grid-danube-grand-prix.jpg" alt="Grand Apex: start grid danube grand prix" width="49%"> <img src="screenshots/02-wheel-to-wheel-battle-dusk.jpg" alt="Grand Apex: wheel to wheel battle dusk" width="49%"> <img src="screenshots/03-race-hud-cockpit-paulista-grand-prix.jpg" alt="Grand Apex: race hud cockpit paulista grand prix" width="49%"> <img src="screenshots/04-night-race-neon-strip-grand-prix.jpg" alt="Grand Apex: night race neon strip grand prix" width="49%"> <img src="screenshots/05-pit-stop-crew-at-work.jpg" alt="Grand Apex: pit stop crew at work" width="49%"> <img src="screenshots/06-storm-chase-ise-bay-grand-prix.jpg" alt="Grand Apex: storm chase ise bay grand prix" width="49%">
 
 <img src="screenshots/grand-apex-gameplay-1.gif" alt="Grand Apex gameplay clip 1" width="49%"> <img src="screenshots/grand-apex-gameplay-2.gif" alt="Grand Apex gameplay clip 2" width="49%">
 
