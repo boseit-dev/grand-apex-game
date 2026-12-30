@@ -8,13 +8,13 @@
 
 ## Download
 
-Latest version: **<!-- sync:version:grand-apex -->1.8.8<!-- /sync -->**, released <!-- sync:date:grand-apex -->15 December 2026<!-- /sync -->.
+Latest version: **<!-- sync:version:grand-apex -->2.0.1<!-- /sync -->**, released <!-- sync:date:grand-apex -->31 December 2026<!-- /sync -->.
 
 <!-- sync:downloads:grand-apex -->
 | Build | Download | Size |
 |---|---|---|
-| Windows (64-bit, zip) | [GrandApex-1.8.8-windows-x64.zip](https://github.com/boseit-dev/boseit-builds/releases/download/grand-apex-1.8.8/GrandApex-1.8.8-windows-x64.zip) | 247 MB |
-| macOS (Apple silicon and Intel) | [GrandApex-1.8.8-macos-universal.zip](https://github.com/boseit-dev/boseit-builds/releases/download/grand-apex-1.8.8/GrandApex-1.8.8-macos-universal.zip) | 318 MB |
+| Windows (64-bit, zip) | [GrandApex-2.0.1-windows-x64.zip](https://github.com/boseit-dev/boseit-builds/releases/download/grand-apex-2.0.1/GrandApex-2.0.1-windows-x64.zip) | 248 MB |
+| macOS (Apple silicon and Intel) | [GrandApex-2.0.1-macos-universal.zip](https://github.com/boseit-dev/boseit-builds/releases/download/grand-apex-2.0.1/GrandApex-2.0.1-macos-universal.zip) | 319 MB |
 <!-- /sync -->
 
 Installed copies update themselves. Installing steps are [below](#installing).
@@ -24,8 +24,8 @@ Installed copies update themselves. Installing steps are [below](#installing).
 <!-- sync:checksums:grand-apex -->
 | File | SHA-256 |
 |---|---|
-| `GrandApex-1.8.8-windows-x64.zip` | `75e5041516e676f5fa408628a3eb99057e43e17a95161de87c2a7aae6dfba649` |
-| `GrandApex-1.8.8-macos-universal.zip` | `426a08b4f903cc09327dd2593da5eba8f6c0e0ee80775917fa53e19636e6c57b` |
+| `GrandApex-2.0.1-windows-x64.zip` | `1ab6cc7c1638a84ad1952f5e08f380291ad828ad8b7220c80005c824fec1caac` |
+| `GrandApex-2.0.1-macos-universal.zip` | `edb15e2bc3ef48437c10fe7b62bccfac15e522f794de6bf43e5d812ed5f70f20` |
 <!-- /sync -->
 
 To check a download on a Mac, run `shasum -a 256` followed by the file name in Terminal. On Windows, run `certutil -hashfile` followed by the file name and `SHA256` in Command Prompt. The result should match the table.
@@ -48,19 +48,24 @@ Race a full season of a Formula-style championship on 24 circuits against 22 dri
 ## Features
 - 24 circuits and 22 drivers from 11 fictional teams
 - Grand Prix, Championship, Driver Career and Time Trial modes
+- Race weekends where you walk the garage, paddock and grid, and talk to your engineer and the press
+- Driving Academy: 18 lessons and one for every circuit, with demonstrations and medals
+- A new challenge every day and every week, with a leaderboard
 - Two-player split-screen, online races for up to 22 drivers, and races over a local network
+- Ranked races, public rooms, online championships and lap records
 - Live commentary, and a race engineer you can talk to on the radio
 - Pit stops, safety cars, stewards and incident replays
 - Six weather types, including rain that changes grip
 - ERS modes, fuel mix and brake bias
-- TV broadcast cameras, telemetry and photo mode
+- Broadcast mode with a TV director, highlights videos up to 4K, telemetry and photo mode
+- Share your liveries, helmets, race suits and wheel displays with other players
 - Keyboard, gamepad and steering wheel support
 
 ## Multiplayer
 
 Grand Apex has three ways to race with others:
 - **Split-screen:** two players on one computer.
-- **Online races:** up to 22 drivers. You need a free Boseit account for online races. A race room exists only while its lobby is open, and there is no chat between players.
+- **Online races:** up to 22 drivers in a room with a code or invite link, no account needed. Ratings, ranked races, online championships and lap records need a free Boseit account. Voice chat between players is optional and off by default; it connects players' computers directly, so they can see each other's IP address. There is no text chat.
 - **Local network:** race over your own network.
 
 Single-player races work fully offline with no account.
@@ -78,7 +83,7 @@ Single-player races work fully offline with no account.
 - Slip wing: F. Overtake boost: R. ERS mode: X
 - Pit strategy menu: M. Pit limiter: L. Box: P
 - Brake bias forward / rearward: [ and ]
-- Talk to the engineer: hold V. Engineer update: T
+- Talk to the engineer: hold V. Engineer update: T. Online voice chat: hold Z
 - Change camera: C. Look back: B. Show or hide HUD: H. Instant replay: Y
 - Reset car to track: Backspace. Pause: Esc
 
@@ -87,6 +92,7 @@ These are the defaults, and every keyboard action can be rebound in Settings. Ga
 ## Accessibility
 - Every keyboard action can be rebound in Settings → Controls.
 - Gamepads work out of the box. Steering wheels and pedals are supported, with a calibration screen.
+- Text size, colour-blind colours, subtitles, reduced motion, and switches instead of held buttons.
 - Race setup lets you choose AI skill, damage and assists.
 - Graphics presets start at Low, so older computers can turn down shadows, reflections and crowds.
 
@@ -116,7 +122,7 @@ No. It is a downloadable desktop game. There is no browser version.
 
 ### Do I need an account?
 
-No. Everything works offline without one. A free Boseit account adds cloud saves and online races, and the same account works in every Boseit game.
+No. Everything works offline without one. A free Boseit account adds cloud saves, ratings, ranked races, online championships and leaderboards, and the same account works in every Boseit game.
 
 ### Why does my Mac or PC warn me when I open it?
 
@@ -136,7 +142,7 @@ On your computer. If you sign in, a cloud copy is kept too, but the copy on your
 
 ## Free Boseit account
 
-You can play offline without an account. A free Boseit account adds cloud saves and online races, and the same account works in every Boseit game.
+You can play offline without an account. A free Boseit account adds cloud saves, ratings, ranked races, online championships and leaderboards, and the same account works in every Boseit game.
 
 ## Support and bug reports
 
@@ -154,13 +160,14 @@ Grand Apex is an original game made by Boseit Studio (Aarush). It uses work from
 
 ## Privacy
 
-There are no ads and no tracking, and nothing is sold. Without an account your progress stays on your device. With a Boseit account, the game stores your email, username, display name, optional picture and cloud saves. Bug reports include what you write and basic system details. Talking to the race engineer by voice is optional and off until you allow the microphone: a short recording of each thing you say is sent to the Grand Apex server and turned into text by Groq's speech recognition, and the text plus a race snapshot is used to write the reply. Recordings, text and replies are not stored. Read the [Grand Apex privacy policy](https://grandapex.vercel.app/privacy) and [terms](https://grandapex.vercel.app/terms).
+There are no ads and no tracking, and nothing is sold. Without an account your progress stays on your device. With a Boseit account, the game stores your email, username, display name, optional picture and cloud saves. Bug reports include what you write and basic system details. Talking to the race engineer by voice is optional and off until you allow the microphone: a short recording of each thing you say is sent to the Grand Apex server and turned into text by Groq's speech recognition, and the text plus a race snapshot is used to write the reply. Recordings, text and replies are not stored. With an account, online race results, published designs and challenge scores are stored too. Read the [Grand Apex privacy policy](https://grandapex.vercel.app/privacy) and [terms](https://grandapex.vercel.app/terms).
 
 ## Version history
 
 <!-- sync:history:grand-apex -->
 | Version | Released | Release notes |
 |---|---|---|
+| 2.0.1 | 31 December 2026 | [What's new in 2.0.1](https://github.com/boseit-dev/boseit-builds/releases/tag/grand-apex-2.0.1) |
 | 1.8.8 | 15 December 2026 | [What's new in 1.8.8](https://github.com/boseit-dev/boseit-builds/releases/tag/grand-apex-1.8.8) |
 | 1.8.7 | 14 December 2026 | [What's new in 1.8.7](https://github.com/boseit-dev/boseit-builds/releases/tag/grand-apex-1.8.7) |
 | 1.8.6 | 12 December 2026 | [What's new in 1.8.6](https://github.com/boseit-dev/boseit-builds/releases/tag/grand-apex-1.8.6) |
@@ -168,7 +175,6 @@ There are no ads and no tracking, and nothing is sold. Without an account your p
 | 1.8.4 | 7 December 2026 | [What's new in 1.8.4](https://github.com/boseit-dev/boseit-builds/releases/tag/grand-apex-1.8.4) |
 | 1.8.3 | 6 December 2026 | [What's new in 1.8.3](https://github.com/boseit-dev/boseit-builds/releases/tag/grand-apex-1.8.3) |
 | 1.8.2 | 6 December 2026 | [What's new in 1.8.2](https://github.com/boseit-dev/boseit-builds/releases/tag/grand-apex-1.8.2) |
-| 1.8.1 | 5 December 2026 | [What's new in 1.8.1](https://github.com/boseit-dev/boseit-builds/releases/tag/grand-apex-1.8.1) |
 <!-- /sync -->
 
 Every release, with full notes and checksums, is on the [releases page](https://github.com/boseit-dev/boseit-builds/releases?q=grand-apex).
