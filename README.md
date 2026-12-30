@@ -1,6 +1,6 @@
 <p align="center"><a href="https://grandapex.vercel.app"><img src=".github/banner.jpg" alt="Grand Apex: A Formula-style racing game with 24 circuits, a driver career, live commentary and a race engineer." width="100%"></a></p>
 
-<p align="center"><b>A free desktop game for Windows and macOS by <a href="https://boseitgames.vercel.app">Boseit Games</a>.</b> It is not a browser game.</p>
+<p align="center"><b>A free desktop game for Windows and macOS by <a href="https://boseitstudio.vercel.app">Boseit Studio</a>.</b> It is not a browser game.</p>
 <p align="center"><a href="https://grandapex.vercel.app"><b>Website</b></a> · <a href="https://grandapex.vercel.app/download"><b>Download</b></a> · <a href="https://boseit.itch.io/grand-apex"><b>itch.io</b></a> · <a href="https://www.youtube.com/watch?v=spRPAalK7XM"><b>Trailer</b></a> · <a href="https://github.com/boseit-dev/boseit-builds/releases?q=grand-apex"><b>All releases</b></a></p>
 
 > [!NOTE]
@@ -41,7 +41,7 @@ To check a download on a Mac, run `shasum -a 256` followed by the file name in T
 
 <img src="screenshots/grand-apex-gameplay-1.gif" alt="Grand Apex gameplay clip 1" width="49%"> <img src="screenshots/grand-apex-gameplay-2.gif" alt="Grand Apex gameplay clip 2" width="49%">
 
-**Grand Apex** is a free downloadable desktop game for Windows and macOS by Boseit Games. It is not a browser game, and it has no in-game purchases.
+**Grand Apex** is a free downloadable desktop game for Windows and macOS by Boseit Studio. It is not a browser game, and it has no in-game purchases.
 
 Race a full season of a Formula-style championship on 24 circuits against 22 drivers from 11 fictional teams, with live commentary, a race engineer on the radio, pit stops, safety cars, stewards and replays. Every team, driver, sponsor and event is fictional, and the game isn't affiliated with Formula 1 or the FIA.
 
@@ -140,11 +140,11 @@ You can play offline without an account. A free Boseit account adds cloud saves 
 
 ## Support and bug reports
 
-Send a bug report from the main menu, Settings or the crash screen in the game. You can also use the [Grand Apex support page](https://grandapex.vercel.app/support) or the [Boseit Games support page](https://boseitgames.vercel.app/support). To delete your Boseit account, see [account deletion](https://grandapex.vercel.app/account-deletion).
+Send a bug report from the main menu, Settings or the crash screen in the game. You can also use the [Grand Apex support page](https://grandapex.vercel.app/support) or the [Boseit Studio support page](https://boseitstudio.vercel.app/support). To delete your Boseit account, see [account deletion](https://grandapex.vercel.app/account-deletion).
 
 ## Credits and licences
 
-Grand Apex is an original game made by Boseit Games (Aarush). It uses work from others, listed on the [credits page](https://grandapex.vercel.app/credits):
+Grand Apex is an original game made by Boseit Studio (Aarush). It uses work from others, listed on the [credits page](https://grandapex.vercel.app/credits):
 - Circuit geometry © OpenStreetMap contributors (ODbL). Elevation from NASA SRTM (public domain).
 - Car model based on “2025 F1 CAR” by Abu Saif (CC BY 4.0). Cockpit steering wheel by OscarContrerasLithgow (CC BY 4.0). Gloves and arms by JUST (CC BY 4.0).
 - Pit crew, marshals, podium people and fans: Microsoft Rocketbox Avatar Library (MIT). Textures and skies from Poly Haven (CC0), façades from ambientCG (CC0).
@@ -179,4 +179,4 @@ Please report security problems privately, as described in the [security policy]
 
 ---
 
-Grand Apex © Boseit Games. All rights reserved. Screenshots and clips are from the real game.
+Grand Apex © Boseit Studio. All rights reserved. Screenshots and clips are from the real game.
