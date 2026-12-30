@@ -1,7 +1,7 @@
 <p align="center"><a href="https://grandapex.vercel.app"><img src=".github/banner.jpg" alt="Grand Apex: A Formula-style racing game with 24 circuits, a driver career, live commentary and a race engineer." width="100%"></a></p>
 
 <p align="center"><b>A free desktop game for Windows and macOS by <a href="https://boseitgames.vercel.app">Boseit Games</a>.</b> It is not a browser game.</p>
-<p align="center"><a href="https://grandapex.vercel.app"><b>Website</b></a> · <a href="https://grandapex.vercel.app/download"><b>Download</b></a> · <a href="https://boseit.itch.io/grand-apex"><b>itch.io</b></a> · <a href="https://www.youtube.com/watch?v=9a8GVY7MR1c"><b>Trailer</b></a> · <a href="https://github.com/boseit-dev/boseit-builds/releases?q=grand-apex"><b>All releases</b></a></p>
+<p align="center"><a href="https://grandapex.vercel.app"><b>Website</b></a> · <a href="https://grandapex.vercel.app/download"><b>Download</b></a> · <a href="https://boseit.itch.io/grand-apex"><b>itch.io</b></a> · <a href="https://www.youtube.com/watch?v=spRPAalK7XM"><b>Trailer</b></a> · <a href="https://github.com/boseit-dev/boseit-builds/releases?q=grand-apex"><b>All releases</b></a></p>
 
 > [!NOTE]
 > This is the public showcase for Grand Apex. The game is free to play but it is not open source: the source code is private, and this repository holds no game code. Downloads come from [boseit-builds](https://github.com/boseit-dev/boseit-builds).
@@ -33,7 +33,7 @@ To check a download on a Mac, run `shasum -a 256` followed by the file name in T
 
 ## Trailer
 
-<a href="https://www.youtube.com/watch?v=9a8GVY7MR1c"><img src="https://img.youtube.com/vi/9a8GVY7MR1c/maxresdefault.jpg" alt="Grand Apex official trailer on YouTube" width="100%"></a>
+<a href="https://www.youtube.com/watch?v=spRPAalK7XM"><img src="https://img.youtube.com/vi/spRPAalK7XM/maxresdefault.jpg" alt="Grand Apex official trailer on YouTube" width="100%"></a>
 
 ## Screenshots
 
