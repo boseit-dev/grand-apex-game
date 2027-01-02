@@ -72,7 +72,7 @@ Single-player races work fully offline with no account.
 
 ## Platforms and system requirements
 - **Windows:** Windows 10 or 11, 64-bit. Minimum: dual-core 2.5 GHz, 8 GB RAM, WebGL 2 graphics (Intel UHD 620 or better). Recommended: quad-core 3 GHz, 16 GB RAM, GTX 1060 / RX 580 or better.
-- **macOS:** macOS 12 or later. One universal download covers Apple silicon and Intel. Minimum 8 GB RAM; Apple silicon with 16 GB recommended.
+- **macOS:** macOS 13 Ventura or later. One universal download covers Apple silicon and Intel. Minimum 8 GB RAM; Apple silicon with 16 GB recommended.
 - **Storage:** about 1 GB free.
 - **Internet:** not needed for single-player races. It is used for online races, the race engineer's spoken answers, cloud saves, update checks and bug reports.
 - A 64-bit Linux build is also available as an extra download on the official website. Phones and tablets aren't supported.
